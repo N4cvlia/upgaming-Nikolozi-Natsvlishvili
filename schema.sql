@@ -46,6 +46,11 @@ CREATE INDEX [IX_Books_AuthorId] ON [Books] ([AuthorId]);
 INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
 VALUES (N'20251026205725_Initial', N'9.0.10');
 
+EXEC sp_rename N'[Books].[PublisherId]', N'PublicationYear', 'COLUMN';
+
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20251026215843_migration2', N'9.0.10');
+
 COMMIT;
 GO
 

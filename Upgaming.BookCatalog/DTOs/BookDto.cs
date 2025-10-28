@@ -1,4 +1,4 @@
-namespace Uppgaming.BookCatalog.DTOs;
+namespace Upgaming.BookCatalog.DTOs;
 
 public class BookDto
 {

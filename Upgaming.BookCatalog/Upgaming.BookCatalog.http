@@ -1,0 +1,6 @@
+@Upgaming.BookCatalog_HostAddress = http://localhost:5207
+
+GET {{Upgaming.BookCatalog_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

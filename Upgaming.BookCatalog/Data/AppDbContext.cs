@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using Uppgaming.BookCatalog.Models;
+using Upgaming.BookCatalog.Models;
 
 namespace Upgaming.BookCatalog.Data;
 

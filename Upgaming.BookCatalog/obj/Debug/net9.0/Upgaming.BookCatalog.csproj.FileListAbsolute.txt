@@ -165,3 +165,7 @@
 /Users/apple/Desktop/WebApplication1/Upgaming.BookCatalog/obj/Debug/net9.0/Upgaming.BookCatalog.pdb
 /Users/apple/Desktop/WebApplication1/Upgaming.BookCatalog/obj/Debug/net9.0/Upgaming.BookCatalog.genruntimeconfig.cache
 /Users/apple/Desktop/WebApplication1/Upgaming.BookCatalog/obj/Debug/net9.0/ref/Upgaming.BookCatalog.dll
+/Users/apple/Desktop/WebApplication1/Upgaming.BookCatalog/obj/Debug/net9.0/Upgaming.BookCatalog.sourcelink.json
+/Users/apple/Desktop/WebApplication1/Upgaming.BookCatalog/bin/Debug/net9.0/FluentValidation.dll
+/Users/apple/Desktop/WebApplication1/Upgaming.BookCatalog/bin/Debug/net9.0/FluentValidation.AspNetCore.dll
+/Users/apple/Desktop/WebApplication1/Upgaming.BookCatalog/bin/Debug/net9.0/FluentValidation.DependencyInjectionExtensions.dll

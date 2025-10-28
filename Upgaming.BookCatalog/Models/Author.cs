@@ -1,4 +1,4 @@
-namespace Uppgaming.BookCatalog.Models;
+namespace Upgaming.BookCatalog.Models;
 
 public class Author
 {

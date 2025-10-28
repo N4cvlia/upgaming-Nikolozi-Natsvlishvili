@@ -21,7 +21,7 @@ namespace Upgaming.BookCatalog.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("Upgaming.BookCatalog.Models.Author", b =>
+            modelBuilder.Entity("Uppgaming.BookCatalog.Models.Author", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -50,7 +50,7 @@ namespace Upgaming.BookCatalog.Migrations
                         });
                 });
 
-            modelBuilder.Entity("Upgaming.BookCatalog.Models.Book", b =>
+            modelBuilder.Entity("Uppgaming.BookCatalog.Models.Book", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -61,7 +61,7 @@ namespace Upgaming.BookCatalog.Migrations
                     b.Property<int>("AuthorId")
                         .HasColumnType("int");
 
-                    b.Property<int>("PublisherId")
+                    b.Property<int>("PublicationYear")
                         .HasColumnType("int");
 
                     b.Property<string>("Title")
@@ -79,28 +79,28 @@ namespace Upgaming.BookCatalog.Migrations
                         {
                             Id = 1,
                             AuthorId = 1,
-                            PublisherId = 2008,
+                            PublicationYear = 2008,
                             Title = "Clean Code"
                         },
                         new
                         {
                             Id = 2,
                             AuthorId = 2,
-                            PublisherId = 2012,
+                            PublicationYear = 2012,
                             Title = "CLR via C#"
                         },
                         new
                         {
                             Id = 3,
                             AuthorId = 1,
-                            PublisherId = 2011,
+                            PublicationYear = 2011,
                             Title = "The Clean Coder"
                         });
                 });
 
-            modelBuilder.Entity("Upgaming.BookCatalog.Models.Book", b =>
+            modelBuilder.Entity("Uppgaming.BookCatalog.Models.Book", b =>
                 {
-                    b.HasOne("Upgaming.BookCatalog.Models.Author", "Author")
+                    b.HasOne("Uppgaming.BookCatalog.Models.Author", "Author")
                         .WithMany("Books")
                         .HasForeignKey("AuthorId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -109,7 +109,7 @@ namespace Upgaming.BookCatalog.Migrations
                     b.Navigation("Author");
                 });
 
-            modelBuilder.Entity("Upgaming.BookCatalog.Models.Author", b =>
+            modelBuilder.Entity("Uppgaming.BookCatalog.Models.Author", b =>
                 {
                     b.Navigation("Books");
                 });
